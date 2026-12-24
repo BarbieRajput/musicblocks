@@ -1,0 +1,110 @@
+{
+    "duplicate-notes-minimal": [
+        [
+            "C4 for 0.6667s until 0.6667s on electronic synth",
+            "C4 for 0.6667s until 1.3333s on electronic synth",
+            "D4 for 0.6667s until 2s on electronic synth",
+            "D4 for 0.6667s until 2.6667s on electronic synth",
+            "E4 for 0.6667s until 3.3333s on electronic synth",
+            "E4 for 0.6667s until 4s on electronic synth",
+            "G4 for 1.3333s until 5.3333s on electronic synth"
+        ]
+    ],
+    "mute-two-mice": [
+        [
+            "C4 for 0.6667s until 0.6667s on electronic synth",
+            "D4 for 0.6667s until 1.3333s on electronic synth",
+            "E4 for 0.6667s until 2s on electronic synth"
+        ],
+        [
+            "G4 for 0.6667s until 0.6667s on electronic synth",
+            "A4 for 0.6667s until 1.3333s on electronic synth",
+            "B4 for 0.6667s until 2s on electronic synth"
+        ]
+    ],
+    "current-interval-minimal": [
+        [
+            "C4 for 0.3333s until 0.3333s on electronic synth",
+            "G4 for 0.3333s until 0.3333s on electronic synth",
+            "A4 for 0.3333s until 0.6667s on electronic synth",
+            "C5 for 0.3333s until 0.6667s on electronic synth",
+            "A4 for 0.3333s until 1s on electronic synth",
+            "E5 for 0.3333s until 1s on electronic synth",
+            "B3 for 0.3333s until 1.3333s on electronic synth",
+            "F4 for 0.3333s until 1.3333s on electronic synth",
+            "G4 for 0.3333s until 1.6667s on electronic synth",
+            "D5 for 0.3333s until 1.6667s on electronic synth",
+            "C4 for 0.3333s until 2s on electronic synth",
+            "C5 for 0.3333s until 2s on electronic synth",
+            "A4 for 0.3333s until 2.3333s on electronic synth",
+            "A5 for 0.3333s until 2.3333s on electronic synth",
+            "E5 for 0.3333s until 2.6667s on electronic synth",
+            "A4 for 0.3333s until 2.6667s on electronic synth",
+            "G4 for 0.3333s until 3s on electronic synth",
+            "E4 for 0.3333s until 3s on electronic synth",
+            "C5 for 0.3333s until 3.3333s on electronic synth",
+            "A3 for 0.3333s until 3.3333s on electronic synth",
+            "G5 for 0.3333s until 3.6667s on electronic synth",
+            "C4 for 0.3333s until 3.6667s on electronic synth",
+            "C6 for 0.3333s until 4s on electronic synth",
+            "A3 for 0.3333s until 4s on electronic synth",
+            "C#2 for 0.3333s until 4.3333s on electronic synth",
+            "C4 for 0.3333s until 4.3333s on electronic synth"
+        ]
+    ],
+    "19-edo-counterpoint-minimal": [
+        [
+            "C4 for 2.6667s until 2.6667s on flute",
+            "E4 for 0.6667s until 3.3333s on flute",
+            "G4 for 0.6667s until 4s on flute",
+            "A#4 for 1.3333s until 5.3333s on flute",
+            "G4 for 1.3333s until 6.6667s on flute",
+            "D#4 for 1.3333s until 8s on flute",
+            "C4 for 2.6667s until 10.6667s on flute"
+        ],
+        [
+            "C3 for 2.6667s until 2.6667s on cello",
+            "E3 for 1.3333s until 4s on cello",
+            "F3 for 1.3333s until 5.3333s on cello",
+            "G3 for 1.3333s until 6.6667s on cello",
+            "G2 for 1.3333s until 8s on cello",
+            "C3 for 2.6667s until 10.6667s on cello"
+        ]
+    ],
+    "just-5limit-polyrhythm-minimal": [
+        [
+            "C4 for 0.6667s until 0.6667s on vibraphone",
+            "E4 for 0.6667s until 1.3333s on vibraphone",
+            "G4 for 0.6667s until 2s on vibraphone",
+            "C5 for 0.6667s until 2.6667s on vibraphone",
+            "G4 for 0.6667s until 3.3333s on vibraphone",
+            "E4 for 0.6667s until 4s on vibraphone",
+            "D4 for 0.6667s until 4.6667s on vibraphone",
+            "C4 for 0.6667s until 5.3333s on vibraphone"
+        ],
+        [
+            "C3 for 0.4444s until 0.4444s on piano",
+            "E3 for 0.4444s until 0.8889s on piano",
+            "G3 for 0.4444s until 1.3333s on piano",
+            "C3 for 0.4444s until 1.7778s on piano",
+            "E3 for 0.4444s until 2.2222s on piano",
+            "G3 for 0.4444s until 2.6667s on piano",
+            "C3 for 0.4444s until 3.1111s on piano",
+            "E3 for 0.4444s until 3.5556s on piano",
+            "G3 for 0.4444s until 4s on piano",
+            "C3 for 0.4444s until 4.4444s on piano",
+            "E3 for 0.4444s until 4.8889s on piano",
+            "G3 for 0.4444s until 5.3333s on piano"
+        ],
+        [
+            "C2 for 0.6667s until 0.6667s on kick drum",
+            "C2 for 0.6667s until 1.3333s on snare drum",
+            "C2 for 0.6667s until 2s on kick drum",
+            "C2 for 0.6667s until 2.6667s on snare drum",
+            "C2 for 0.6667s until 3.3333s on kick drum",
+            "C2 for 0.6667s until 4s on snare drum",
+            "C2 for 0.6667s until 4.6667s on kick drum",
+            "C2 for 0.6667s until 5.3333s on snare drum"
+        ]
+    ]
+}
