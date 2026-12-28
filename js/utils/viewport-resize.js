@@ -25,6 +25,8 @@
         const canvases = document.querySelectorAll("canvas");
 
         canvases.forEach(c => {
+            // Widgets size their own canvases.
+            if (c.closest("#floatingWindows")) return;
             c.style.width = "100%";
             c.style.height = "100%";
         });

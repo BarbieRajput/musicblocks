@@ -67,6 +67,20 @@ describe("viewport-resize", () => {
         });
     });
 
+    test("keeps the size that a widget gave its own canvas", () => {
+        document.body.innerHTML =
+            '<canvas id="myCanvas"></canvas>' +
+            '<div id="floatingWindows"><canvas style="width: 700px; height: 100px"></canvas></div>';
+        require("../viewport-resize");
+        jest.advanceTimersByTime(150);
+        window.dispatchEvent(new Event("resize"));
+
+        const widgetCanvas = document.querySelector("#floatingWindows canvas");
+        expect(widgetCanvas.style.width).toBe("700px");
+        expect(widgetCanvas.style.height).toBe("100px");
+        expect(document.getElementById("myCanvas").style.width).toBe("100%");
+    });
+
     test("stretches every canvas to fill its container after the initial delay", () => {
         require("../viewport-resize");
 
