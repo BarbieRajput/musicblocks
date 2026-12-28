@@ -143,6 +143,8 @@ const setupActivityRecorder = activityInstance => {
                 // or its pixel density changes; scale it into the fixed recording size.
                 const ratio = canvas.width / (canvas.clientWidth || canvas.width);
                 const top = (toolbar ? toolbar.offsetHeight : 0) * ratio;
+                // The canvas can be transparent, showing its CSS background colour.
+                recordCtx.fillStyle = canvas.style.backgroundColor;
                 recordCtx.fillRect(0, 0, canvasWidth, canvasHeight);
                 recordCtx.drawImage(
                     canvas,

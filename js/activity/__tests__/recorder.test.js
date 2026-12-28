@@ -453,7 +453,7 @@ describe("recorder", () => {
 
             document.getElementById.mockImplementation(id => {
                 if (id === "record") return mockStart;
-                if (id === "myCanvas") return { width: 800, height: 600 };
+                if (id === "myCanvas") return { width: 800, height: 600, style: {} };
                 if (id === "toolbars") return { offsetHeight: 0 };
                 return null;
             });
@@ -799,7 +799,7 @@ describe("recorder", () => {
             global.localStorage = { getItem: jest.fn(() => mode) };
             document.getElementById.mockImplementation(id => {
                 if (id === "record") return mockStart;
-                if (id === "myCanvas") return { width: 800, height: 600 };
+                if (id === "myCanvas") return { width: 800, height: 600, style: {} };
                 return null;
             });
             document.createElement.mockImplementation(() => ({
@@ -879,7 +879,7 @@ describe("recorder", () => {
             canvasStream = { addTrack: jest.fn(), getTracks: () => [videoTrack] };
             document.getElementById.mockImplementation(id => {
                 if (id === "record") return mockStart;
-                if (id === "myCanvas") return { width: 800, height: 600 };
+                if (id === "myCanvas") return { width: 800, height: 600, style: {} };
                 return null;
             });
             document.createElement.mockImplementation(() => ({
@@ -918,9 +918,35 @@ describe("recorder", () => {
             expect(audioTrack.stop).toHaveBeenCalled();
         });
 
+        it("records the background colour that the canvas is showing", async () => {
+            const canvas = { width: 800, height: 600, style: { backgroundColor: "#303030" } };
+            const filled = [];
+            const ctx = {
+                drawImage: jest.fn(),
+                fillRect: () => filled.push(ctx.fillStyle)
+            };
+            document.getElementById.mockImplementation(id => {
+                if (id === "record") return mockStart;
+                if (id === "myCanvas") return canvas;
+                return null;
+            });
+            document.createElement.mockImplementation(() => ({
+                getContext: () => ctx,
+                captureStream: () => canvasStream
+            }));
+
+            await startCanvasRecording();
+            expect(filled.pop()).toBe("#303030");
+
+            // A Set background block changes it while recording.
+            canvas.style.backgroundColor = "#ff0000";
+            global.requestAnimationFrame.mock.calls.pop()[0]();
+            expect(filled.pop()).toBe("#ff0000");
+        });
+
         it("re-reads the crop each frame when the canvas is resized", async () => {
             // An 800 CSS px wide canvas at ratio 2 under a 50 CSS px toolbar.
-            const canvas = { width: 1600, height: 1200, clientWidth: 800 };
+            const canvas = { width: 1600, height: 1200, clientWidth: 800, style: {} };
             const drawImage = jest.fn();
             document.getElementById.mockImplementation(id => {
                 if (id === "record") return mockStart;
